@@ -1,0 +1,13 @@
+Flask
+Flask-SQLAlchemy
+Flask-Babel
+python-dotenv
+googlemaps
+openai
+google-cloud-dialogflow
+PyPDF2
+joblib
+pandas
+numpy
+requests
+Werkzeug

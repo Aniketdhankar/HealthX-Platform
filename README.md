@@ -9,7 +9,7 @@
 ### 🤖 Multilingual AI Chatbot
 - Powered by large language models via OpenRouter.
 - Conversational health assistant for quick help, tips, and first-aid guidance.
-- Supports multiple languages (using Flask-Babel).
+- Supports multiple languages.
 
 ### 📊 AI Smart Report Analyzer
 - Upload PDF lab reports.
